@@ -1,0 +1,5 @@
+Welcome to the Roll20 Rogue Trader API wiki. These pages will be dedicated towards listing requirements, instructions for use, demonstrating example uses, and documenting known bugs for each of the javascript files available. These javascript files have been written exclusively for the <Roll20.com> API. They were written with the intention of providing tools for [Rogue Trader](https://www.fantasyflightgames.com/en/products/rogue-trader/) and [Deathwatch](https://www.fantasyflightgames.com/en/products/deathwatch/) games. However, these tools can easily be used in any of the following systems by [FFG](https://www.fantasyflightgames.com/en/index/).
++ [Dark Heresy](https://www.fantasyflightgames.com/en/products/dark-heresy/)
++ [Dark Heresy 2nd Edition](https://www.fantasyflightgames.com/en/products/dark-heresy-second-edition/)
++ [Black Crusade](https://www.fantasyflightgames.com/en/products/black-crusade/)
++ [Only War](https://www.fantasyflightgames.com/en/products/only-war/)
