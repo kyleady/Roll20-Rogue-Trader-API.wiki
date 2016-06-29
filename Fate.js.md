@@ -15,4 +15,6 @@ For these functions to work, the following must be true.
 + The Current and Max values for the Fate Attribute must be valid numbers.
 
 #### Future Work
+I would like to create an ObjectMath.js that stores a library of functions for handling the operators +=, -=, =, /=, =, ?, ?=, ?+, ?-, ?, ?/ for Attributes like Fate, Cohesion, Dam, Pen, Felling, Hits, etc.
+
 Later on I plan to store all of the chat:message events into one script. This way players can be alerted if they misspell a command or simply use the wrong API command.
