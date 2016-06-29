@@ -23,10 +23,12 @@ The functions tailored to the gm allow them to swiftly set the cohesion at the b
    Sets the current and max squad cohesion to this value. Publicly announces the current and max cohesion. (GM only).
 
 ## Requirements
-* Must have a Character Sheet named "Damage Catcher".
+* Must have a character sheet named "Damage Catcher".
 * That Character Sheet must have an Attribute named "Cohesion"
 
 ## Future Work
+The character sheet hosting the Cohesion Attribute should be "Squad Oath". It would include the Oath currently taken by the Space Marine Squad, the Cohesion Attribute, and other Squad related information. Players should be allowed to edit the Character Sheet and Cohesion manually, but the event of changing the cohesion manually should announce the result to all players, just as if it was edited through these commands.
+
 For a standardized syntax, !Cohesion should be an action. In this case it would be a Cohesion check (/r D10 <= Cohesion).
 
 Privately viewing the current Cohesion should be moved over to !Cohesion ? and !Cohesion ?=
