@@ -42,7 +42,14 @@ If the roll to hit is successful, the system will immediately roll for the damag
 
 ## Requirements
 
-
+* Characters must have "WS" and "Unnatural WS" Attributes in order to fire Melee Weapons.
+* Characters must have "BS" and "Unnatural BS" Attributes in order to fire Ranged Weapons.
+* Characters must have "Wp" and "Unnatural Wp" Attributes in order to fire Psychic Attacks.
+* A Library of weapons, stored in individual handouts. The System will search for the following information inside the Handout:
+  * Class - The text found after the first "<strong>Class</strong>: ", until the end of the line, will be recorded as the weapon's Class. The currently accepted classes are "Melee", "Ranged", "Thrown", and "Psychic". "Ranged" is the default if no known class is specified. This information is quite important to denote which characteristics are used, whether the Strength Bonus should be included in the Damage, is Rate of Fire needed, etc.
+  * Range - The text found after the first "<strong>Range</strong>: ", until the end of the line, will be interpreted as the weapon's Range. If "PR" is found within the Range, it will mark the range as multiplied by the Effective Psy Rating of the character, and it will remove any occurrence of "PR" and " x " from the interpreted text. Next it will remove any occurrence of "m" from the interpreted text (usually standing for meters). Next it will search for "k" in the interpreted text. If found, it will remove any occurrence of "k" from the text and prepare to multiply the final result by 1000 (it assumes that the k in Range refers to kilometers). Currently Range is not used by AmmoTracker.js but it has code to find it in the event that Range is needed.
+  * Rate of Fire - The text found after the first "<strong>RoF</strong>: ", until the end of the line, will be interpreted as the weapon's Rate of Fire. If nothing is found, it will search for "<strong>Rate of Fire</strong>: " instead. If the text up until the first "/" is exactly equal to "S" then the weapon is marked as able to fire on Single. If the text between that "/" and the next "/" is a number > 0, the weapon is marked as being able to fire on Semi with a maximum RoF equal to that number. If the text after the second "/" (up until the "<br>") is a number > 0, the weapon is marked as being able to fire on Full with a RoF equal to that number.
+  * Damage - The text found after the first "<strong>Damage</strong>: ", until the end of the line, will be interpreted as the weapon's Damage. If nothing is found, it will search for "<strong>Dam</strong>: " instead. 
 
 ## Future Work
 
