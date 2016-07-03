@@ -40,16 +40,51 @@ If there is enough ammunition to fire, the roll to hit is made. The output is in
 
 If the roll to hit is successful, the system will immediately roll for the damage of the weapon. The output is in the form of a [roll template](https://wiki.roll20.net/Roll_Templates). The roll template's title is Damage and the character doing the Damage. The first entry is the Damage Rolled. The second entry is the Damage Type. The third entry is the Penetration Rolled. The fourth entry is the notes, listing all of the special rules the weapon has and all of the special rules added on in the special rules input section.
 
+**!ParseTest \<weapon name>**
+Allows the GM to test if the System interprets a weapon handout correctly. Searches for the named weapon in the handouts. If found, it will log() the following in the API console:
+* Class
+* Range
+* Single
+* Semi
+* Full
+* Damage
+* D10s
+* D5s
+* Damage
+* Pen
+* Clip
+* Reload
+* Special
+
+**!ResetAmmo**
+Resets the ammunition to its maximum for every selected character. If nothing is selected, then it attempts to reset the ammunition of every single character in your library. Any Attributes that ends in " Ammo" will have its current value set to its max value. Note that it does not look up the Clip size of the weapon. Therefore, upgrades such as a Backpack Ammo Supply can be represented by editing the associated weapon's ammo Attribute's max value. 
+
 ## Requirements
 
 * Characters must have "WS" and "Unnatural WS" Attributes in order to fire Melee Weapons.
 * Characters must have "BS" and "Unnatural BS" Attributes in order to fire Ranged Weapons.
 * Characters must have "Wp" and "Unnatural Wp" Attributes in order to fire Psychic Attacks.
 * A Library of weapons, stored in individual handouts. The System will search for the following information inside the Handout:
-  * Class - The text found after the first "<strong>Class</strong>: ", until the end of the line, will be recorded as the weapon's Class. The currently accepted classes are "Melee", "Ranged", "Thrown", and "Psychic". "Ranged" is the default if no known class is specified. This information is quite important to denote which characteristics are used, whether the Strength Bonus should be included in the Damage, is Rate of Fire needed, etc.
-  * Range - The text found after the first "<strong>Range</strong>: ", until the end of the line, will be interpreted as the weapon's Range. If "PR" is found within the Range, it will mark the range as multiplied by the Effective Psy Rating of the character, and it will remove any occurrence of "PR" and " x " from the interpreted text. Next it will remove any occurrence of "m" from the interpreted text (usually standing for meters). Next it will search for "k" in the interpreted text. If found, it will remove any occurrence of "k" from the text and prepare to multiply the final result by 1000 (it assumes that the k in Range refers to kilometers). Currently Range is not used by AmmoTracker.js but it has code to find it in the event that Range is needed.
-  * Rate of Fire - The text found after the first "<strong>RoF</strong>: ", until the end of the line, will be interpreted as the weapon's Rate of Fire. If nothing is found, it will search for "<strong>Rate of Fire</strong>: " instead. If the text up until the first "/" is exactly equal to "S" then the weapon is marked as able to fire on Single. If the text between that "/" and the next "/" is a number > 0, the weapon is marked as being able to fire on Semi with a maximum RoF equal to that number. If the text after the second "/" (up until the "<br>") is a number > 0, the weapon is marked as being able to fire on Full with a RoF equal to that number.
-  * Damage - The text found after the first "<strong>Damage</strong>: ", until the end of the line, will be interpreted as the weapon's Damage. If nothing is found, it will search for "<strong>Dam</strong>: " instead. 
+  * Class - The text found after the first `"<strong>Class</strong>: "`, until the end of the line, will be recorded as the weapon's Class. The currently accepted classes are "Melee", "Ranged", "Thrown", and "Psychic". "Ranged" is the default if no known class is specified. This information is quite important to denote which characteristics are used, whether the Strength Bonus should be included in the Damage, is Rate of Fire needed, etc.
+  * Range - The text found after the first `"<strong>Range</strong>: "`, until the end of the line, will be interpreted as the weapon's Range. If "PR" is found within the Range, it will mark the range as multiplied by the Effective Psy Rating of the character, and it will remove any occurrence of "PR" and " x " from the interpreted text. Next it will remove any occurrence of "m" from the interpreted text (usually standing for meters). Next it will search for "k" in the interpreted text. If found, it will remove any occurrence of "k" from the text and prepare to multiply the final result by 1000 (it assumes that the k in Range refers to kilometers). Currently Range is not used by AmmoTracker.js but it has code to find it in the event that Range is needed.
+  * Rate of Fire - The text found after the first `"<strong>RoF</strong>: "`, until the end of the line, will be interpreted as the weapon's Rate of Fire. If nothing is found, it will search for `"<strong>Rate of Fire</strong>: "` instead. If the text up until the first "/" is exactly equal to "S" then the weapon is marked as able to fire on Single. If the text between that "/" and the next "/" is a number > 0, the weapon is marked as being able to fire on Semi with a maximum RoF equal to that number. If the text after the second "/" (up until the "<br>") is a number > 0, the weapon is marked as being able to fire on Full with a RoF equal to that number.
+  * Damage - The text found after the first `"<strong>Damage</strong>: "`, until the end of the line, will be interpreted as the weapon's Damage. If nothing is found, it will search for `"<strong>Dam</strong>: "` instead. Within the weapon's Damage, the System will search for the following.
+    * Number of D5s - The number found between the start and the first occurrence of "D5" is recorded as the number of D5s this weapon rolls at base. If "D5" is not found or the number is invalid, it will default to 0 D5s. Currently there is no support for PR x D5. By default, the number of D5s is 0.
+    * Number of D10s - The number found between the start and the first occurrence of "D10" is recorded as the number of D10s this weapon rolls at base. If "D10" is not found, or the number is invalid, it will default to 0 D10s. An occurrence of "PR" in this region marks the number of D10s as being multiplied by the character's Psy Rating. Occurrences of "PR" and " x " are removed before testing if the interpreted text is a number. By default, the Number of D10s is 0.
+    * Damage Base - The number found after "D10", or after "D5" if "D10 is not found", or from the beginning if neither was found, up until the Damage Type, or the end of the line, is recorded as the base damage of the weapon. An occurrence of "PR" in this region marks the base damage as instead being equivalent to the character's Effective Psy Rating. By default, Damage Base is 0.
+    * Damage Type - The text found in a link is marked as the weapon's Damage Type. If no link is found, it will treat the entire Damage formula as the Damage Type. If "E" is found, it will mark this weapon as an Energy. If "R" is found, it will mark this weapon as Rending. If "X" is found, it will mark this weapon as Explosive. Otherwise, it will mark this weapon as Impact. Please note that a weapon that does not have a link for damage, but does have PR in its damage formula, would be interpreted as Rending, even if it was marked with "X" or "I". This is due to the broad search it does when no link is found.
+  * Penetration -  The text found after the first `"<strong>Penetration</strong>: "`, until the end of the line, will be interpreted as the weapon's Penetration. If nothing is found, it will search for `"<strong>Pen</strong>: "` instead. If "PR" is found, it will remove any occurrences of "PR" and " x " and mark the Penetration as being multiplied by the character's Effective Psy Rating. If the remaining text is a number, that number will be the weapon's Penetration. Otherwise it will default to 0 Penetration.
+  * Clip - The text found after the first `"<strong>Clip</strong>: "`, until the end of the line, will be interpreted as the weapon's Clip. If the interpreted text is a number, that number will be stored as the weapon's maximum clip size. If no valid number is found, the weapon is assumed not to have a clip by default.
+  * Reload - The text found after the first `"<strong>Reload</strong>: "`, until the end of the line, will be recorded as the weapon's Reload. This code is not currently used, but could be utilized at a later time.
+  * Special - The text found after the first `"<strong>Special</strong>: "`, until the end of the line, will be interpreted as the weapon's Qualities and Special Rules. This section will be searched for mentions of Qualities, Talents, and Traits, as mentioned above. When Special Ammunition is used, the System will open up that Special Ammunition's Handout, but it will ONLY search for that ammunition's special rules.
 
 ## Future Work
+!ResetAmmo should be replaced with !AmmoReset for syntax consistency.
 
+!Ammo [\<weapon name>] should be added to whisper to the player the current number of shots remaining for each weapon (or the specified weapon).
+
+!AmmoClear should delete every attribute that ends with " Ammo" for each selected character. In [Deathwatch](https://www.fantasyflightgames.com/en/products/deathwatch/), characters often rent a weapon only for the duration of a mission. Their list of ammo attributes could grow quite long, especially with all of the combinations of Special Ammunition. This cluttered list would make the proposed !Ammo command less useful.
+
+Narrowing down the valid field for Damage Type to after Damage Base would avoid rare bug where Explosive and Impact attacks that scale off of Psy Rating being interpreted as Rending Damage Type when no link to the meaning of the damage type is included.
+
+Allowing the Damage Base to scale off of Psy Rating instead of having Psy Rating replace the Damage Base. For example, **Damage**: D10 + PR x 2 E.
