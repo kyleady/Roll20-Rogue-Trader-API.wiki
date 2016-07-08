@@ -21,8 +21,7 @@ For example, `!Time += 2 days 10 centuries` would increase the date by 25002 day
 
 If the date passes an event in the Calendar, the GM will be privately offered the ability to record the event in the log book. If the event is a repeating event (such as Colony growth), the GM will be informed how many that event happened and will be offered to keep it on the Calendar.
 
-It is possible to add `myCalendar.AgeCharacter(characterid,currentTime["days"])` for each of your player characters right before `delete myCalendar` within "!Time += ". This allows you to keep track of their age.
-(GM only).
+It is possible to add `myCalendar.AgeCharacter(characterid,currentTime["days"])` for each of your player characters right before `delete myCalendar` within "!Time += ". This allows you to keep track of that character's age. (GM only).
 
 **!Time**  
    Whispers the current date to the user. (Players and GM)
@@ -39,7 +38,7 @@ It is possible to add `myCalendar.AgeCharacter(characterid,currentTime["days"])`
   * **+ \<x>** - Modifies the date by \<x> days. Combines with @. For example, `!Event Necrons enter into hibernation. @ 22nd of Terra, 40,000 + -4,000,000 years`
   * **% \<x>** - Specifies the number of days before this event happens again. Currently only accepts input in days.
 
-Events in the calendar and logbook will automatically be placed in chronological order. If it was re-ordered, it will put itself back in chronological order once another event is added or the date changes.
+Events in the calendar and logbook will automatically be placed in chronological order. If it was re-ordered, it will put itself back in chronological order once another event is added or the date changes. (GM only)
 
 ## Requirements
 
@@ -57,6 +56,6 @@ Allow **!Event % \<x>** to use weeks, months, years, decades, centuries.
 
 Create the Logbook, Calendar, Day, Month, and Year objects when not found.
 
-The age of the character is vulnerable to StatReset.js. If used, it would overwrite the years information with the days information stored in the max field.
+The age of the character is vulnerable to StatReset.js. If used, it would overwrite the years information with the days information stored in the max field!
 
 Make the AgeCharacter more user friendly without direct editing of API coding.
