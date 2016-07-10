@@ -6,10 +6,10 @@ Randomly generates weapons for randomly generated xenos civilizations. These wea
 
 There is no frontend output for this script. It is meant to supplement XenosGenerator.js and VehicleGenerator.js.
 
-*TechRoll(rerolls, diceSides, diceNum)*   
+**TechRoll(rerolls, diceSides, diceNum)**   
   TechoRoll initially rolls diceNum number of dice with diceSides sides. If rerolls is 0, it simply outputs the initial roll, unmodified. If rerolls is greater than zero, TechRoll rolls the initial roll rerolls number of times and outputs the highest of those rolls. If rerolls is less than zero, TechRoll rolls the initial roll AbsoluteValue(rerolls) number of times and outputs the lowest of those rolls. For example TechRoll(-3,10,2) would output the minimum of (2D10,2D10,2D10). By default rerolls is -1. By default diceSides is 10. By default diceNum is 1. Therefore TechRoll() = minimum of (D10,D10).
 
-*RandomWeapon(type, tech, qualities, blast, rangemultiplier, clipmultiplier)*   
+**RandomWeapon(type, tech, qualities, blast, rangemultiplier, clipmultiplier)**   
   Takes the input and outputs an object detailing a weapon. XenosGenerator.js and VehicleGenerator.js take that weapon object and not only convert it into text on a Character Sheet but also construct a Token Macro to fire that weapon. The inputs affect the following:
 * type - The weapon type. The currently accepted types are 'melee', 'thrown', 'pistol', 'basic', 'heavy', and 'superheavy'. By default this is 'melee'.
 * tech - A numerical representation of the tech level of the xenos civilization. It determines the base number of rerolls used in TechRoll(). By default this is -1.
