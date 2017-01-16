@@ -7,7 +7,7 @@ Welcome to the Roll20 Rogue Trader API wiki. These pages will be dedicated towar
 ---
 
 The code and the wiki have been organized into distinct sections. A brief summary of each section follows.
-+ [General Utility]() - Functions and API Commands for any Roll20 game, no matter the rule set.
-+ [INQ Prototypes]() - Prototypes which act as the fundamentals for many of the scripts within [INQ System]().
-+ [INQ System]() - API Commands designed specifically for my campaigns.
-+ [Unloved Code]() - Scripts that have not and likely will not be updated.
++ [General Utility](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/General-Utility) - Functions and API Commands for any Roll20 game, no matter the rule set.
++ [INQ Prototypes](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQ-Prototypes) - Prototypes which act as the fundamentals for many of the scripts within [INQ System](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQ-System).
++ [INQ System](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQ-System) - API Commands designed specifically for my campaigns.
++ [Unloved Code](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Unloved-Code) - Scripts that have not and likely will not be updated.
