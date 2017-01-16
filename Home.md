@@ -3,3 +3,11 @@ Welcome to the Roll20 Rogue Trader API wiki. These pages will be dedicated towar
 + [Dark Heresy 2nd Edition](https://www.fantasyflightgames.com/en/products/dark-heresy-second-edition/)
 + [Black Crusade](https://www.fantasyflightgames.com/en/products/black-crusade/)
 + [Only War](https://www.fantasyflightgames.com/en/products/only-war/)
+
+---
+
+The code and the wiki have been organized into distinct sections. A brief summary of each section follows.
++ [General Utility]() - Functions and API Commands for any Roll20 game, no matter the rule set.
++ [INQ Prototypes]() - Prototypes which act as the fundamentals for many of the scripts within [INQ System]().
++ [INQ System]() - API Commands designed specifically for my campaigns.
++ [Unloved Code]() - Scripts that have not and likely will not be updated.
