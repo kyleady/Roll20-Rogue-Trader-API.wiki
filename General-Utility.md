@@ -1,5 +1,3 @@
-#General Utility
-
 The scrips within the General Utility section will include utility functions meant to simplify programming and/or full API Commands that can be used in any Roll20 game, no matter the system of rules that is being used.
 
 ###API Commands
