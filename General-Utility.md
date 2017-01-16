@@ -2,7 +2,7 @@ The scrips within the General Utility section will include utility functions mea
 
 ###API Commands
 
-* [Find.js]() - API Command that allows players to use key words to search through every handout and character sheet they can view. Also contains Functions for using keywords to find and trim results.
+* [Find.js]() - API Command that allows players to use key words to search through every handout and character sheet they can view.
 * [GetLink.js]() - API Command which takes a name and attempts to find a handout or charactersheet with that exact name, creating a public HTML link in the chat.
 * [SendTo.js]() - API Command which allows the GM to send the party or a specific player to a map by keywords. Can also return players to the main party.
 * [Where.js]() - API Command that allows the GM to quickly view where the party is and where each individual player who is on their own map is.
@@ -14,6 +14,7 @@ The scrips within the General Utility section will include utility functions mea
 * [CentralInput.js]() - Object through which all of the user API Commands can be fed through. It will warn the user if the command they input was not recognized by any of your functions it contains.
 * [DefaultCharacter.js]() - Function which tries to find the one character in the campaign that only the specified player controls.
 * [EachCharacter.js]() - Function built off of _.each(), it takes the user msg and your function to load up and apply your function to each selected character.
+* [MatchingObjs.js]() - Functions which take in key phrases and custom search criteria to return an array of matching Roll20 Objects.
 * [NumberModifier.js]() - Function which does very simple calculations from text.
 * [ReadAll.js]() - Function which provides an adhoc solution to the problem of Handout/Characters having empty notes/gmnotes the first time they are viewed after each spin up.
 * [StatHandler.js]() - Function which allows players to quickly view and edit their attributes.
