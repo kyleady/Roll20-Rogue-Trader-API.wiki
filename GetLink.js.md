@@ -13,6 +13,3 @@ If a Link is given in the input, the function will create a hyperlink with the t
 
 ## Requirements
 \-
-
-## Future Work
-\-
