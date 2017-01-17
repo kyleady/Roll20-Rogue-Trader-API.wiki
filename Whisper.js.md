@@ -33,7 +33,3 @@ Is the same as
 ## Requirements
 
 \-
-
-## Future Work
-
-\-
