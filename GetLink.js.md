@@ -4,7 +4,7 @@ Gives a function that can find a specific handout or character sheet and output 
 
 ##Usage
 
-`GetLink(Name,Link)`  
+**GetLink(Name,Link)**  
 A function that outputs an HTML hyperlink.
 
 If the Link is not given, the function searches the titles of your handouts and character sheets for an exact match to the Name input. If there are multiple exact matches, the function will link to the first match. If no matches are found, it will instead return the string Name with no hyperlink.
