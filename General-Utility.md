@@ -9,7 +9,7 @@ The scrips within the General Utility section will include utility functions mea
 ###Functions, Objects, Prototype Extensions
 
 * [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js) - Function which allows quick access to/editting of character attributes. Generic monsters will read and write to the individual token before checking the monster character sheet they are based on.
-* [CanViewAttribute.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CanViewAttribute.js) - Function to retrieve player ids/all that can view the character/handout in the form of an array.
+* [CanViewAttribute.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CanViewAttribute.js) - Function to retrieve player ids/all that can view the character that holds the Attribute, in the form of an array.
 * [CentralInput.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CentralInput.js) - Object through which all of the user API Commands can be fed through. It will warn the user if the command they input was not recognized by any of your functions it contains.
 * [DefaultCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/DefaultCharacter.js) - Function which tries to find the one character in the campaign that only the specified player controls.
 * [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js) - Function built off of _.each(), it takes the user msg and your function to load up and apply your function to each selected character.
