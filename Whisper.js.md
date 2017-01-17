@@ -12,10 +12,13 @@ Further, both the whisper and announce functions default to not being included i
 * speakingAs is the string name of the voice that is speaking. If no speakingAs is given, it will default to "INQ", the System name.
 * options is an object of options fed into sendChat. By default, noarchive is flagged as true.
 
-The most common usage is the System whispering a result of their input to a just one player. For example,  
+The most common usage is the System whispering a result of their input to just one player. For example,  
 `whisper("Please try again.", msg.playerid);`  
 Is the same as  
-`sendChat("INQ", "/w \"" + getObj("player", msg.playerid).get("_displayname") + "\" Please try again.", null, {noarchive: true});`
+
+    sendChat("INQ",
+      "/w \"" + getObj("player", msg.playerid).get("_displayname") + "\" Please try again.",
+      null, {noarchive: true});
 
 **announce(content, speakingAs, options)**
 * content is the string content of the public announcement.
