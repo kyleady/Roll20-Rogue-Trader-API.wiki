@@ -5,13 +5,11 @@ The INQCharaterParser was made primarily to parse the bio/gmnotes of a Roll20 ch
 
 It is suggested that you do not use this prototype directly. Instead, let new INQCharacter() make use of it.
 
-To see how the bio is parsed, refer to [INQParser.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQParser.js)
-
-Lists with weapon, skill, talent, trait, gear, or psychic power in their name will be saved. All other lists will be ignored.
-
-Movement is to expected to be in an html table. The table must either have move in its name or be unnamed. All other tables will be ignored.
-
-Any rules will be stored in the Special Rules of the INQCharacter.
+Once the the bio/gmnotes are parsedby the [INQParser.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQParser.js), the content will be organized as follows
+* Lists with weapon, skill, talent, trait, gear, or psychic power in their name will be saved. If multiple lists with similar names are found, they will be added to one another. All other lists will be ignored.
+* Tables that have move in their name or are unnamed will be saved as Movement. All other tables will be ignored.
+* Rules will be stored in the Special Rules of the INQCharacter.
+* Misc content will be ignored.
 
 ## Requirements
 
