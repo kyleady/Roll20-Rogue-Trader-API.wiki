@@ -4,7 +4,7 @@ This folder contains all the prototypes that manage parsing HTML Links with side
 
 ## Supporting
 
-Only supports HTML Links to Handouts and Character Sheets within the campaign. Outside links are not supported.
+Only supports HTML Links to Handouts within the campaign. Outside links and links to Character Sheets are not supported.
 
 ## Future Work
 
