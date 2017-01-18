@@ -39,6 +39,3 @@ If the character "DogCat" existed, it would be returned in the results from the 
 
 ## Requirements
 \-
-
-## Future Work
-\-
