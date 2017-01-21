@@ -1,52 +1,47 @@
 ## Purpose
 
-This is intended to be an API Command that allows users to view and edit their attributes. However, I cannot know the attributes that you intend to use in your personal campaign. You will have to create the regex yourself and are recommended to add it to [CentralInput](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CentralInput.js).
+This is an API Command that allows users to view and edit their attributes. However, I cannot know the attributes that you intend to use in your personal campaign. This API Command currently allows players to view/edit all of their characters attributes with no corrections for spelling and capitalization.
+
+You are encouraged to correct for spelling, capitalization, and spacing while also providing alternate names for attributes. For example, you may want to allow players to access the Str attribute with str, Strength, or S.
+
+    if(/^\s*(S|Str|Strength)\s*$/i.test(name)){
+      name = Str;
+    }
 
 ## Setup
 
-Determine the list of attributes you would like players to have API access to. Add the function to the CentralInput object.
+Setup is not required, but is encouraged.
 
-You are encouraged to use the following for attributes players can view/edit on their characters.
+You can limit the attributes that players can access by making a list within `yourAttributes`.
 
-    on("ready", function(){
-      var attributeList = [
+You can correct for spelling, capitalization, spacing, and alternate names within `function correctAttributeName(name)`.
 
-        //your attributes here
-
-      ];
-      var regex = "!"
-      regex += "\s*(|max)";
-      regex += "\s*(";
-      _.each(attributeList, function(attr){
-        regex += attr;
-        regex += "|"
-      });
-      regex = regex.replace(/|$/,"");
-      regex += ")";
-      regex += "\s*" + numModifier.regexStr();
-      regex += "\s*(\d*|max|current)";
-      regex += "\s*$";
-
-      var re = RegExp(regex, "i");
-
-      CentralInput.addCMD(re, function(matches, msg){
-        //input a function here to be sure the spelling, capitalization, and spacing
-        //of the attribute is exactly right. Players will try many variations.
-        //matches[2] = correctAttributeName(matches[2]);
-        statHandler(matches, msg);
-      }, true);
-    });
-
-The same can be done for party stats, making the following change.
-`statHandler(matches, msg, {partyStat: true});`
-
+The basic setup provided does not make use of the partyStat option.
 
 My personal setup is contained within StatRoll.js to keep it outside of the General Utility folder.
 
 
 ## Usage
 
-**statHandler(matches, msg, options)**
+####![max] attr \<attribute name\> \<operator\> [\<modifier sign\> \<modifier absolute value\>]
+  * max will signal that we are working with the maximum of the attribute instead of its current value.
+  * attribute name is the name of the attribute we are working with
+  * operator is the type of operation we are doing on the attribute. See [NumberModifier.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/NumberModifier.js).
+  * modifier sign is the sign of the modifier, + or -.
+  * modifier absolute value is the positive integer value of the modifier.
+
+Allows players to view and edit their attributes by making use of statHandler().
+
+
+Examples
+
+**!attr WS ?+ 10** would privately report the selected characters' Weapon Skill attribute +10 to the user.
+
+**!attr Int /= 2** would divide the selected characters' Intelligence attribute by two.
+
+**!max attr S = current** would set the selected characters' max Strength equal to their current values.
+
+####statHandler(matches, msg, options)
 
 * matches is an array of the matches delivered by CentralInput.
   * matches[0] is the same as msg.content, but is not used within this function.
@@ -70,20 +65,12 @@ If the operator contains an equals sign, the attribute will be modified. The use
 
 Note that players will not be alerted if the gm makes a change.
 
-Examples
-
-**!WS ?+ 10** would privately report the selected characters' Weapon Skill attribute +10 to the user.
-
-**!Int /= 2** would divide the selected characters' Intelligence attribute by two.
-
-**!max S = current** would set the selected characters' max Strength equal to their current values.
-
 ## Requirements
 * [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js)
 * [CanViewAttribute.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CanViewAttribute.js)
-* [CentralInput.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CentralInput.js) (recommended)
+* [CentralInput.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CentralInput.js)
 * [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js) 
-* [GetLink.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/GetLink.js) (recommended)
+* [GetLink.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/GetLink.js)
 * [NumberModifier.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/NumberModifier.js)
 * [TextHash.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/TextHash.js)
 * [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
