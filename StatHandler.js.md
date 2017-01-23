@@ -1,12 +1,7 @@
 ## Purpose
 
-This is an API Command that allows users to view and edit their attributes. However, I cannot know the attributes that you intend to use in your personal campaign. This API Command currently allows players to view/edit all of their characters attributes with no corrections for spelling and capitalization.
+This is an API Command that allows users to view and edit their attributes. However, I cannot know the attributes that you intend to use in your personal campaign. This API Command currently allows players to view/edit all of their characters attributes with no corrections for spelling, capitalization, or spacing.
 
-You are encouraged to correct for spelling, capitalization, and spacing while also providing alternate names for attributes. For example, you may want to allow players to access the Str attribute with str, Strength, or S.
-
-    if(/^\s*(S|Str|Strength)\s*$/i.test(name)){
-      name = Str;
-    }
 
 ## Setup
 
@@ -14,21 +9,31 @@ Setup is not required, but is encouraged.
 
 You can limit the attributes that players can access by making a list within `yourAttributes`.
 
+    yourAttributes = ["WS", "BS", "S", "T", "Ag", "Per", "Wp", "Int", "Fel"];
+
 You can correct for spelling, capitalization, spacing, and alternate names within `function correctAttributeName(name)`.
 
-The basic setup provided does not make use of the partyStat option.
+    function correctAttributeName(name){
+      if(/^\s*(S|Str|Strength)\s*$/i.test(name)){
+        name = S;
+      }
+      return name;
+    }
 
-My personal setup is contained within StatRoll.js to keep it outside of the General Utility folder.
+
+The basic setup provided does not make use of the partyStat option. See below for the effects of the partyStat option.
+
+My personal setup is contained within StatRoll.js. This is to keep it outside of the General Utility folder.
 
 
 ## Usage
 
-####![max] attr \<attribute name\> \<operator\> [\<modifier sign\> \<modifier absolute value\>]
+####![max] attr \<attribute name\> \<operator\> [\<modifier sign\>] [\<modifier absolute value\>]
   * max will signal that we are working with the maximum of the attribute instead of its current value.
   * attribute name is the name of the attribute we are working with
   * operator is the type of operation we are doing on the attribute. See [NumberModifier.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/NumberModifier.js).
   * modifier sign is the sign of the modifier, + or -.
-  * modifier absolute value is the positive integer value of the modifier.
+  * modifier absolute value is the positive integer value of the modifier. It may also be the words current or max.
 
 Allows players to view and edit their attributes by making use of statHandler().
 
@@ -49,11 +54,11 @@ Examples
   * matches[2] is the exact name of the attribute
   * matches[3] is the text operator (as determined by [numModifier](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/NumberModifier.js))
   * matches[4] is the sign of the modifier (optional)
-  * matches[5] is the absolute value of the modifier (optional)
+  * matches[5] is the absolute value of the modifier. It may also be the word max or current. (optional)
 * msg is the msg that came from the event `on("chat:message", function(msg){});`
 * options allows for the following
   * options["show"] - a flag for whether or not any results or alerts will be shown. By default this will be true.
-  * options["partyStat"] - a flag for whether or not the attribute is shared by the whole party (ie The attribute is not on the selected character). By default this will be false.
+  * options["partyStat"] - a flag for whether or not the attribute is a globally unique attribute shared by the whole party (ie The attribute is not held by the selected character). By default this will be false.
 
 statHandler() uses [eachCharacter()](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js), applying the API Command to each selected character.
 
