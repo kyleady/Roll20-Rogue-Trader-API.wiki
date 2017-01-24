@@ -8,7 +8,9 @@ Currently able to parse Melee Weapons, Ranged Weapons, Thrown Weapons, Psychic A
 
 ## Future Work
 
-Eventually I would like to expand [INQWeapon.js]().toAbility() for use with custom weapons that have no Handout to refer to.
+I would like to expand [INQWeapon.js]().toAbility() for use with custom weapons that have no Handout to refer to.
+
+Eventually, I would like to be able to parse Starship Weapons.
 
 Far later, I would like to build in the randomization from [Sector Generation]() into prototypes that inherent from INQWeapon, such as INQWeaponGenerator.
 
