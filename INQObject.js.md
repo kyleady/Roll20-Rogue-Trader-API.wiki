@@ -15,7 +15,7 @@ It comes with the following method
 
 ####INQObject.prototype.toLink(quantity)
 
-Outputs an HTML link to the object that was parsed to make this object. May add an additional note of a given quantity as well.
+Outputs an HTML link to the Roll20 object that was parsed to make this object. May add an additional note of a given quantity as well.
 
 ## Requirements
 
