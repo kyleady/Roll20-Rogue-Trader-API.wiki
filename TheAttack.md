@@ -38,6 +38,12 @@ The ammo will be tracked with an attribute on the character named "Ammo - \<weap
 
 If you need to keep track of the ammo of two identical weapons separately, give them custom names within the options hash such as Bolt Pistol 1 and Bolt Pistol 2.
 
+**Warning**: Called Shots that miss by less than three degrees of failure will not consume ammo. This is my own addition.
+
+**Warning**: Lightning Attacks have their maximum hits limited to WS Bonus divided by two (minimum two). Swift Attacks have their maximum hits limited to WS Bonus divided by three (minimum three). I found the normal limits too generous.
+
+**Warning**: Proven(X) weapons do not increase damage rolls below X to X. Instead, dice that are below X are re-rolled once. There is no easy way to increase dice to X, however it is easy to re-roll dice that are below X in Roll20.
+
 The API Command will output the following
 * A link to the weapon used.
 * A link to the ammunition used (if used).
