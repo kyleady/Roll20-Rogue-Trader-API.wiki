@@ -19,9 +19,42 @@ This API Command wraps up all the details of rolling to hit, rolling damage, and
     * Semi Auto
     * Full Auto
     * Called Shot
-    * All Out Attack 
+    * Swift Attack
+    * Lightning Attack
   * whisper - should this attack be privately whispered to the GM? By default NPC attacks are whispered to the GM and player attacks are made publicly.
   * Any details of the weapon can be overwritten. Arrays such as Special will by added to instead of overwritten. See [INQWeapon.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQWeapon.js)
 
+If the weapon cannot be found, the user will be informed and the API Command will cease there.
+
+If there are too many weapons that match, the user will receive a list of suggestions.
+
+If Ammo is given and it cannot be found, the user will be informed and the API Command will cease there.
+
+If Ammo is given and there are too many matches, the user will receive a list of suggestions.
+
+If there is not enough ammo, the user will be informed and the weapon will not fire.
+
+The ammo will be tracked with an attribute on the character named "Ammo - \<weapon name\>".
+
+If you need to keep track of the ammo of two identical weapons separately, give them custom names within the options hash such as Bolt Pistol 1 and Bolt Pistol 2.
+
+The API Command will output the following
+* A link to the weapon used.
+* A link to the ammunition used (if used).
+* The Rate of Fire and max number of hits.
+* The remaining ammunition (if applicable).
+* The roll to hit.
+* An option to re-roll to hit (if the attack missed).
+* The damage roll (if the attack hit and the weapon can deal damage).
+
+This API Command makes use of the [eachCharacter()](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js) function.
+
+This API Command makes use of the [attrValue()](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js) function.
+
 ## Requirements
 
+* [AttributeValue](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js)
+* [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js)
+* [INQ Prototypes](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQ-Prototypes)
+* [TextHash.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/TextHash.js)
+* [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
