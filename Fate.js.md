@@ -1,22 +1,15 @@
 ## Purpose
-Fate.js allows players to quickly spend a Fate Point from the chat window. Often times players have just failed a roll or will want to add a success to a passed test. These simple functions allow them to quickly spend a single Fate Point and immediately get a report of how many Fate Points remain.
-
-The GM gains access to a function which allows them to swiftly reset the Fate Points of every token selected. This is a practice often undertaken by the GM at the beginning of each session.
+Fate.js allows players to spend a Fate Point from the chat window. Often times players have just failed a roll or will want to add a success to a passed test. These simple functions allow them to spend a single Fate Point and immediately get a report of how many Fate Points remain. However, it is too difficult to predict every possible use of the Fate Point, so no action is taken by this API Command after the Fate Point is spent.
 
 ## Usage
-**!Fate**  
-   Makes every selected token attempt to spend a Fate Point. Each one will either report that they have cannot spent a Fate Point or they will report that the Fate Point is spent and how many Fate Points remain. Keep in mind that players can only select tokens that control. (Players and GM).
+**!Fate** (Players and GM)
 
-**!FateReset**  
-   Restores the Fate Points of every selected token to their Maximum. Reports the characters who had their Fate Points Reset, including those who already had their maximum number of Fate Points. If no valid tokens were selected, it alerts the gm. (GM only).
+   Makes every selected token (see [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js)) attempt to spend a Fate Point. Each one will either whisper to the user that they have already spent all their Fate Points or if they have remaining Fate Points they will announce that they are spending a Fate Point.
+
+If they successfully spent a Fate Point, a whisper will be sent to the user detailing how many Fate Points remain.
 
 ## Requirements
-For these functions to work, the following must be true.
-+ Tokens must be [linked to character sheets](https://wiki.roll20.net/Token_Features#Represents_Character_.282.29).
-+ Those character sheets must have an Attribute named Fate.
-+ The Current and Max values for the Fate Attribute must be valid numbers.
 
-## Future Work
-I would like to create an ObjectMath.js that stores a library of functions for handling the operators +=, -=, =, /=, =, ?, ?=, ?+, ?-, ?, ?/ for Attributes like Fate, Cohesion, Dam, Pen, Felling, Hits, etc.
-
-Later on I plan to store all of the chat:message events into one script. This way players can be alerted if they misspell a command or simply use the wrong API command.
+* [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js)
+* [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js)
+* [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
