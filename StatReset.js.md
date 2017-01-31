@@ -4,15 +4,20 @@ Allows the gm to quickly reset every stat and remove all status markers of every
 
 ## Usage
 
-**!ResetToken**  
-   Checks if a selected token is linked to a character. If so, it will reset bar2(blue) and bar3(red) to their maximums and it will reset bar1 (green) to 0 as I use it to represent Fatigue. It will also go to the linked character sheet and reset every attribute to its max, unless the attribute is named Fatigue. It will reset Fatigue to 0.
+**!Reset [Token]**
 
-Even though certain attributes may be linked to the character sheet, and reseting them on the character sheet will reset them on the token, the double work accounts for when the bars are not linked to any attributes.
+**!Everything = Max** (GM only)
+
+   Checks if a selected token is linked to a character. If so, it will do the following
+
+* Set each attribute the linked character has to its max value.
+* Set each bar the token has to its max value.
+* Remove any status markers on the graphic.
+* Deletes any gmnotes on the graphic (specifically to target any local attributes left by [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js))
+
+Even though certain attributes may be linked to the character sheet, and resetting them on the character sheet will reset them on the token, the double work accounts for when the bars are not linked to any attributes.
 
 ## Requirements
 
-None. This script will function for any game system, even if you do not have an attribute named Fatigue. However, in that case you should edit the code so that it resets bar1(green) to its maximum instead of 0.
-
-## Future Work
-
-To retain a constant syntax, I would like to move over to **!TokenReset** so as to be similar to **!FateReset**.
+* [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js)
+* [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
