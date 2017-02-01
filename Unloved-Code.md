@@ -2,6 +2,6 @@ This section contains all of the scripts which worked well enough for myself, bu
 
 While this section is labeled "Unloved" I will admit to loving tools I have built here quite a bit. I just know that there are higher priorities in life right now than making this code editable. If I do find myself with spare time, I will be eager to revisit this section.
 
-+ [Calendar and Event Tracking]() - API Commands and Objects for keeping track of the passage of time, keeping track of upcoming events, and swiftly transforming them into a log book as they are passed by.
-+ [INQ Campaign Setup]() - Only one script at the moment. API Command for taking text copied from a pdf and transforming them into a character sheet.
-+ [Sector Generation]() - Combines rules from various [Rogue Trader](https://www.fantasyflightgames.com/en/products/rogue-trader/) books with my own ideas to randomly generate an entire sector, warp routes, individual solar systems, planets, xenos, weapons for the xenos, and adventure seeds. 
++ [Calendar and Event Tracking](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Calendar-and-Event-Tracking) - API Commands and Objects for keeping track of the passage of time, keeping track of upcoming events, and automatically transforming them into a log book as they are passed by.
++ [INQ Campaign Setup](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CharacterImporter.js) - Only one script at the moment. API Command for taking text copied from a pdf and transforming them into a character sheet.
++ [Sector Generation](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Sector-Generation) - Combines rules from various [Rogue Trader](https://www.fantasyflightgames.com/en/products/rogue-trader/) books with my own ideas to randomly generate an entire sector, warp routes, individual solar systems, planets, xenos, weapons for the xenos, and adventure seeds. 
