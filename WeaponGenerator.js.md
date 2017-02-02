@@ -47,7 +47,5 @@ The weapon also has the following qualities which are used internally to constru
 * weapon.AreaSaturation (int)
 
 ## Requirements
-Requires Find.js for the GetLink() function.
 
-## Future Work
-Random values should be adjusted as more play testing is done.
+* [GetLink.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/GetLink.js)
