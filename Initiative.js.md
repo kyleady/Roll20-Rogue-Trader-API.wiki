@@ -41,7 +41,15 @@ If you attempt to edit an Initiative roll that is not there yet, a new one will 
 
 If you attempt to set an Initiative roll equal to a number with **!Init = \<modifier\>** when it has not been rolled yet, it will skip the new roll and just set the roll equal to the modifier.
 
-If new Initiative rolls were added to an existing turn order or Initiative rolls were edited, they will be moved to maintain the descending order. If the Initiative is already out of descending order, the new rolls will be placed above the first roll that is less.
+If new Initiative rolls were added to an existing turn order or Initiative rolls were edited, they will be moved to maintain the descending order. If the Initiative is already out of descending order, the new rolls will be placed at the end of the turn order.
+
+Keep in mind that selecting a large group of tokens and re-rolling their initiative will replace their rolls one at a time. This means that if the turn order had already started moving, such as [5, 3, 20,14, 10], replacing the turns one at a time will preserve the turn order as best it can. For example, if the re-rolls were done in this order, 5->8, 14->7, 20->15, 10->12, 3->6 then the resulting turn order would be [12, 8, 7, 6, 15]. If you use **!Init Reset** before re-rolling everyone's initiative, or if the turn order is already starting with the highest number, you will not run into this issue.
+
+**!Initiative Reset**
+
+**!Initiative Clear** (GM only)
+
+Clears out every turn from the turn tracker.
 
 ## Requirements
 
