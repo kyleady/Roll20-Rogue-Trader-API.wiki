@@ -4,7 +4,7 @@ When creating new characters, it is important to ensure that a standard is met s
 
 ## Usage
 
-**!New [Player] <character type>** (GM only)
+**!New [Player] \<character type\>** (GM only)
 
 Including Player places the details of the character in the bio. If it is not included, the details will be in the gmnotes.
 
