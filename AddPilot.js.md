@@ -4,7 +4,7 @@ While a vehicle character sheet does not need a pilot, it can be useful for when
 
 ## Usage
 
-**!Add Pilot [pilot keywords]** (GM only)
+**!Add Pilot \<pilot keywords\>** (GM only)
 
 Uses the keywords to search the Roll20 character sheets for a matching pilot. If no matches are found, the GM will be warned. If too many matches are found, the System will ask the user to specify.
 
@@ -16,5 +16,6 @@ Adds a copy of every Attribute the pilot has onto the vehicle, resetting any val
 
 ## Requirements
 
+* [CentralInput.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CentralInput.js)
 * [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js)
 * [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
