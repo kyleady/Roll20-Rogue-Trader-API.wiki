@@ -10,7 +10,7 @@ Currently INQStarship cannot parse Roll20 character sheets. It can be used to ma
 
 Eventually, I would like to build off of the INQParser to create INQStarshipParser.
 
-Much later, I would like to build in the randomization from [Sector Generation](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Sector-Generation) into prototypes that inherent from these, such as INQStarshipGenerator, INQVehicleGenerator, etc.
+Much later, I would like to build in the randomization from [Sector Generation](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Sector-Generation) into prototypes that inherent from these, such as INQStarshipGenerator.
 
 ## Prototypes
 
