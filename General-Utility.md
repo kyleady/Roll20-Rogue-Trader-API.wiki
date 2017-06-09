@@ -1,12 +1,12 @@
 The scrips within the General Utility section will include utility functions meant to simplify programming and/or full API Commands that can be used in any Roll20 game, no matter the system of rules that is being used.
 
-###API Commands
+### API Commands
 
 * [Find.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Find.js) - API Command that allows players to use key words to search through every handout and character sheet they can view.
 * [SendTo.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/SendTo.js) - API Command which allows the GM to send the party or a specific player to a map by keywords. Can also return players to the main party.
 * [Where.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Where.js) - API Command that allows the GM to quickly view where the party is and where each individual player who is on their own map is.
 
-###Functions, Objects, Prototype Extensions
+### Functions, Objects, Prototype Extensions
 
 * [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js) - Function which allows quick access to/editting of character attributes. Generic monsters will read and write to the individual token before checking the monster character sheet they are based on.
 * [CanViewAttribute.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CanViewAttribute.js) - Function to retrieve player ids/all that can view the character that holds the Attribute, in the form of an array.
