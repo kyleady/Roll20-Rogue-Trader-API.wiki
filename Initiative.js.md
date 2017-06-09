@@ -16,9 +16,9 @@ These API Commands allow the GM to setup initiative order before combat and edit
 **!Initiative [\<operator\> \<modifier\>]** (GM only)
 
 * operator accepts the following
-  * + - rolls initiative and adds in the modifier.
-  * - - rolls initiative and subtracts out the modifier.
-  * * - rolls initiative with bonus to the roll multiplied by the modifier.
+  * \+ - rolls initiative and adds in the modifier.
+  * \- - rolls initiative and subtracts out the modifier.
+  * \* - rolls initiative with bonus to the roll multiplied by the modifier.
   * / - rolls initiative with bonus to the roll divided by the modifier.
   * = - sets the initiative roll equal to the modifier.
   * += - adds the modifier to the previous initiative roll.
