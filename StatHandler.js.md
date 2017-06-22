@@ -28,7 +28,7 @@ My personal setup is contained within StatRoll.js. This is to keep it outside of
 
 ## Usage
 
-####![max] attr \<attribute name\> \<operator\> [\<modifier sign\>] [\<modifier absolute value\>]
+#### ![max] attr \<attribute name\> \<operator\> [\<modifier sign\>] [\<modifier absolute value\>]
   * max will signal that we are working with the maximum of the attribute instead of its current value.
   * attribute name is the name of the attribute we are working with
   * operator is the type of operation we are doing on the attribute. See [NumberModifier.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/NumberModifier.js).
@@ -46,7 +46,7 @@ Examples
 
 **!max attr S = current** would set the selected characters' max Strength equal to their current values.
 
-####statHandler(matches, msg, options)
+#### statHandler(matches, msg, options)
 
 * matches is an array of the matches delivered by CentralInput.
   * matches[0] is the same as msg.content, but is not used within this function.
@@ -69,6 +69,16 @@ If the operator contains a question mark, no edits will be made. The user will b
 If the operator contains an equals sign, the attribute will be modified. The user and the GM will be informed of the change. If options["partyStat"] is true, the change will be a public announcement.
 
 Note that players will not be alerted if the gm makes a change.
+
+#### attrTable(name, current, max, options)
+
+* *name* is the title of the table.
+* *current* is the current value of the attribute being displayed in the table.
+* *max* is the max value of the attribute being displayed in the table.
+* *options* is an object storing all the additional options for the function
+  * *options["color"]* is the color used for the Max and Current labels.
+
+Outputs an HTML table as a string.
 
 ## Requirements
 * [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js)
