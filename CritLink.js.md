@@ -13,29 +13,19 @@ This was created before [Find.js](https://github.com/kyleady/Roll20-Rogue-Trader
   * X or Explosive
   * S or Starship
   * V or Vehicle
-* location specifies the hit location. If not included, it will use the OnesLocation and TensLocation in the Damage Variables to determine the Hit Location. Starship and Vehicle Critical Effects tables do care about hit location. The following locations are accepted:
+* location specifies the hit location. If not included, it will use the OnesLocation and TensLocation in the Damage Variables to determine the Hit Location. Starship Critical Effects tables do not care about hit location. The following locations are accepted:
   * H or Head
   * RA or Right Arm
   * LA or Left Arm
   * B or Body
   * RL or Right Leg
   * LL or Left Leg
+  * Motive Systems
+  * Hull
+  * Weapon
+  * Turret
 
 A link to the handout with the name \<damage type\> Critical Hit [- \<hit location\>].
-
-* damage type is one of the following:
-  * Vehicle
-  * Starship
-  * Impact
-  * Rending
-  * Energy
-  * Explosive
-* hit location is one of the following
-  * Head
-  * Arm
-  * Body
-  * Leg
-
 
 ## Requirements
 
