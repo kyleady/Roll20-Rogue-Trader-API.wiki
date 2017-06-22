@@ -33,6 +33,10 @@ The following locations are valid
 * Starboard
 * Port
 * Aft
+* Motive Systems
+* Hull
+* Weapon
+* Turret
 
 ## Requirements
 
