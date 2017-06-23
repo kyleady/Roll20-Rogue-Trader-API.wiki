@@ -37,5 +37,14 @@ Example
 
 If the character "DogCat" existed, it would be returned in the results from the matchingObjs array. As long as there are no characters with the exact title "cat dog", "DogCat" would survive the trimToPerfectMatches().
 
+**matchingAttrNames(graphicid, phrase)**
+* graphicid is the id of the roll20 graphic that represents a character.
+* phrase will be broken down into keywords for use in both **matchingObjs()** and **trimToPerfectMatches()**.
+
+Returns an array of names of all of the attribute names that match the given phrase, including all of the temporary attributes stored in the graphic's gmnotes.
+
+If one of the matches is an exact match to the phrase, the function will return an array only including the exact match.
+
+
 ## Requirements
 \-
