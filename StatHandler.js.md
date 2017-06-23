@@ -68,6 +68,8 @@ If the operator contains a question mark, no edits will be made. The user will b
 
 If the operator contains an equals sign, the attribute will be modified. The user and the GM will be informed of the change. If options["partyStat"] is true, the change will be a public announcement.
 
+If you attempt to set a temporary attribute in the graphic's gmnotes equal to its max value and there is no corresponding attribute on the character sheet, the temporary attribute will be deleted. This effectively resets the temporary attribute.
+
 Note that players will not be alerted if the gm makes a change.
 
 #### attrTable(name, current, max, options)
