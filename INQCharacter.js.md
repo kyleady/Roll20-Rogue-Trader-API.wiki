@@ -13,7 +13,7 @@ Example
     var character = getObj("character", characterid);
     var inqcharacter = new INQCharacter(character);
 
-If character is a string, INQCharacterImportParser.js will be used. INQCharacterImportParser.js is still highly experimental and no documentation has been developed for this temperamental feature.
+If character is a string, [INQCharacterImportParser.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQCharacterImportParser.js) will be used.
 
 #### INQCharacter.prototype.has(item, list)
 
