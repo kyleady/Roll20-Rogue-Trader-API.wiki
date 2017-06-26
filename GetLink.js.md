@@ -16,4 +16,4 @@ If a Link is given in the input, the function will create a hyperlink with the t
 
 ## Requirements
 
-* MatchingObjs.js
+* [MatchingObjs.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/MatchingObjs.js)
