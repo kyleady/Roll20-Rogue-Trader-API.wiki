@@ -13,6 +13,8 @@ Example
     var character = getObj("character", characterid);
     var inqcharacter = new INQCharacter(character);
 
+If character is a string, INQCharacterImportParser.js will be used. INQCharacterImportParser.js is still highly experimental and no documentation has been developed for this temperamental feature.
+
 #### INQCharacter.prototype.has(item, list)
 
 Used to check if the INQCharacter has a specific Skill, Weapon, Psychic Power, Talent, or Trait.
