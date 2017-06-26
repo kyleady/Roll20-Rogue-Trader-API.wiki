@@ -26,7 +26,6 @@ Once the the notes/gmnotes are parsedby the [INQParser.js](https://github.com/ky
     * Free
     * Half
     * Full
-    * # Full
   * Special Rules: Saves the list as an array of [INQLink](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQLink)s unless it is simply a -.
   * Weight: Numerical value.
   * Requisition: Numerical value.
@@ -45,7 +44,6 @@ Once the the notes/gmnotes are parsedby the [INQParser.js](https://github.com/ky
     * Corruption
     * Psyniscience
   * Opposed: Accepts Yes or No
-
 * Misc content will be ignored.
 
 If a Rule was found that did not fit the expected form, the details of the Rule will not be saved and the GM will be warned.
