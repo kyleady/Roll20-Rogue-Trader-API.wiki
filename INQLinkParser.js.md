@@ -11,7 +11,7 @@ The link is in the following form
 [opening HTML tag]link name[closing HTML tag][(link groups)][(x link quantity)][+link bonus]
 
 * The opening and closing HTML tags are optional.
-* The link name cannot contain the <>() characters. It may not begin with a comma, space, or dash.
+* The link name cannot contain the <>();+ characters. It may not begin with a comma, space, or dash.
 * The link groups are optional. Individual group names may not contain the () characters. The first group name may not begin with an x. The groups are split into an array by commas.
 * The link quantity is optional. It must be a positive integer.
 * The link bonus is optional. It must be a positive integer.
