@@ -13,6 +13,8 @@ Example
     var weapon = getObj("handout", handoutid);
     var inqweapon = new INQWeapon(weapon);
 
+If weapon is a string, INQWeaponNoteParser.js will be used instead.
+
 #### INQWeapon.prototype.has(quality)
 
 Used to check if the INQWeapon has a specific Quality.
