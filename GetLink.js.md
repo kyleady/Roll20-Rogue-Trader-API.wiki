@@ -2,7 +2,7 @@
 
 Gives a function that can find a specific handout or character sheet and output a link to it. This particular function is referenced by many other scripts in this repository, as they use the API to generate handouts and character sheets with links to one another.
 
-##Usage
+## Usage
 
 **GetLink(Name,Link)**  
 
