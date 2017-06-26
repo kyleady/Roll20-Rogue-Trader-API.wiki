@@ -16,3 +16,4 @@ Much later, I would like to build in the randomization from [Sector Generation](
 
 * [INQCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQCharacter.js) - Prototype which holds all of the defaults of an INQ Character and can create a new Roll20 Character. It is also able to pass on the duty of parsing a Roll20 Character to the INQCharacterParser prototype.
 * [INQCharacterParser.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQCharacterParser.js) - Prototype for parsing a Roll20 Character and filling out all of the details of an INQCharacter.
+* [INQCharacterImportParser.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQCharacterImportParser.js) - Prototype for parsing a string, likely copy-pasted from a pdf, and filling out all of the details of an INQCharacter.
