@@ -13,7 +13,7 @@ Example
     var weapon = getObj("handout", handoutid);
     var inqweapon = new INQWeapon(weapon);
 
-If weapon is a string, INQWeaponNoteParser.js will be used instead.
+If weapon is a string, [INQWeaponNoteParser.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQWeaponNoteParser.js) will be used instead.
 
 #### INQWeapon.prototype.has(quality)
 
@@ -68,6 +68,7 @@ Adds in any benefits from the character's Effective Psy Rating to the weapon det
   * inqcharacter is the character using the weapon, in the form of an [INQCharacter](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQCharacter.js).
   * ammo is an array of Special Ammunition options that player can choose from when firing the weapon.
   * options allows the user to specify any extra details for making [TheAttack](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/TheAttack)
+    * options["custom"] alerts toAbility to include all the details of the weapon in the options hash as the weapon cannot be looked up later in a Roll20 handout.
 
 Outputs the text for [TheAttack](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/TheAttack) API Command for the given character using the weapon. This text is intended to be placed in a Roll20 character's Ability.
 
@@ -81,6 +82,10 @@ The following details are handled:
 #### INQWeapon.prototype.toNote()
 
 When a custom weapon has been constructed (most often for NPCs), there is no weapon to refer to. This function outputs a single line string that is meant to concisely detail the weapon on the NPC's Roll20 character sheet.
+
+#### INQWeapon.prototype.valueOf()
+
+When javascript attempts to convert the INQWeapon object into a primitive value using the valueOf() method, the toNote() method, as detailed above, will be called. This allows you to use log("My favorite weapon is the " + weapon + ".") without even knowing if weapon is just a string or an INQWeapon object.
 
 ## Requirements
 
