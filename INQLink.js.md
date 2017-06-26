@@ -38,6 +38,10 @@ Example
     //the output would be
     //"Scholastic Lore(Philosophy, Numerology)+20"
     
+#### INQLink.prototype.valueOf()
+
+When javascript attempts to convert the INQLink object into a primitive value using the valueOf() method, the toNote() method, as detailed above, will be called. This allows you to use `log("The word of the day is " + word + ".")` without even knowing if word is just a string or an INQLink object.
+
 ## Requirements
 
 * [INQ Prototypes](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQ-Prototypes.js)
