@@ -21,9 +21,9 @@ The string is parsed by [INQLinkParser.js]. The Name of the INQLink is used for 
   * The PenDiceType is optional.
   * The Penetration is optional.
 * Clip: It recognizes Clip #.
-* Reload: It recognizes (Reload|Rld)[:][#](Free|Half|Full)
+* Reload: It recognizes \(Reload|Rld\)[:][#]\(Free|Half|Full\)
 * If a detail doesn't match any of the above patterns, it will be tossed in with the special rules.
 
 ## Requirements
 
-[INQPrototypes](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQPrototypes)
+* [INQPrototypes](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQPrototypes)
