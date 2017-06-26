@@ -18,3 +18,4 @@ Far later, I would like to build in the randomization from [Sector Generation]()
 
 * [INQWeapon.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQWeapon.js) - Prototype which holds all of the details of an INQ Weapon and can output the weapon as a Note or Ability. It is also able to pass on the duty of parsing a Roll20 Handout to the INQWeaponParser prototype.
 * [INQWeaponParser.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQWeaponParser.js) - Prototype for parsing a Roll20 Handout and filling out all of the details of an INQWeapon.
+* [INQWeaponNoteParser.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQWeaponNoteParser.js) - Prototype for parsing a string and filling out all of the details of an INQWeapon.
