@@ -1,0 +1,4 @@
+This section contains scripts for API Commands that import information copy-pasted from pdfs. The unreliability of copy-pasting from a pdf and the varying standards FFG for standard layouts makes this code difficult to use. I do not plan to spend time making this code any more user friendly. I personally found the code useful and leave it up to others to use as well.
+
+* [ImportCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/ImportCharacter.js) - API Command for importing a character copy-pasted into a roll20 character sheet.
+* [ImportWeapon.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/ImportWeapon.js) - API Command for creating a roll20 Ability compatible with [TheAttack](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/TheAttack) from a weapon note.
