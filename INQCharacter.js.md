@@ -51,11 +51,13 @@ Returns the total Characteristic bonus for the specified stat  in the form of an
 
 Bonus = Floor(Characteristic/10) + Unnatural Characteristic
 
-#### INQCharacter.prototype.toCharacterObj(isPlayer)
+#### INQCharacter.prototype.toCharacterObj(isPlayer, characterid)
 
 Uses the details of the INQCharacter to make a new Roll20 character.
 
 If isPlayer is true, the notes will be written in the bio. If false, they will be written in the gmnotes. By default isPlayer is false.
+
+If characterid points to a valid Roll20 character object, then the details of the character will be written on that character object, overwriting the old character.
 
 ## Requirements
 
