@@ -80,6 +80,9 @@ This is an alternate API Command for [StatHandler.js](https://github.com/kyleady
 * Armour_R
 * Armour_P
 * Armour_A
+* Structural Integrity
+* Tactical Speed
+* Aerial Speed
 * Profit Factor 
 
 Note that Profit Factor is a partyStat, meaning that the same Profit Factor will be edited no matter who is selected.
