@@ -10,9 +10,9 @@ Uses the keywords to search the Roll20 character sheets for a matching pilot. If
 
 The pilot will be added to each token with a character sheet that is selected.
 
-Adds a line break to the end of the vehicle's gmnotes. After which, the bio and the gmnotes of the pilot are copy-pasted onto the end of the gmnotes of the vehicle.
-
 Adds a copy of every Attribute the pilot has onto the vehicle, resetting any value to its max value.
+
+**The following will be disabled until fetching and editing Character Bio's becomes more reliable**: Adds a line break to the end of the vehicle's gmnotes. After which, the bio and the gmnotes of the pilot are copy-pasted onto the end of the gmnotes of the vehicle.
 
 ## Requirements
 
