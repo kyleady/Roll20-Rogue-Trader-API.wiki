@@ -41,6 +41,8 @@ If the character sheet is a starship
 
 Once the graphic is detailed, it is saved as the character's default token.
 
+If the character sheet does not have an avatar yet, the default token will be set as the avatar as well.
+
 ## Requirements
 
 * [CentralInput.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CentralInput.js)
