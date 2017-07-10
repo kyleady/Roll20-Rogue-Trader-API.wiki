@@ -8,6 +8,12 @@ When writing a custom character, with custom weapons, this API Command will conv
 
 Uses [INQWeaponNoteParser.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQWeaponNoteParser.js) to make an [INQWeapon](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/INQWeapon.js) out of your input. It then uses INQWeapon.prototype.toAbility() to give every selected character an ability to use that weapon.
 
+Adjusts the weapon damage based on the following details:
+* Strength Bonus of the Character
+* Fist
+* Mighty Shot
+* Crushing Blow
+
 If no character is selected, the API Command will warn the user and abort.
 
 ## Requirements
