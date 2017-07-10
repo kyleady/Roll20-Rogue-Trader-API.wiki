@@ -26,6 +26,8 @@ Example uses:
 
 `attrValue("Unnatural S", {graphicid: graphic.id, setTo: 2});` would set the Unnatural S of the character who represents the graphic to 2. The function will return the result of 2.
 
+`attrValue("Wounds", {graphicid: graphic.id, bar: "bar3"});` would return the current value of the graphic's third bar, even if it has nothing to do with Wounds.
+
 ## Requirements
 * [TextHash.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/TextHash.js)
 * [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
