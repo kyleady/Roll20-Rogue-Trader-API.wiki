@@ -41,10 +41,6 @@ If you need to keep track of the ammo of two identical weapons separately, give 
 
 **Warning**: Called Shots that miss by less than three degrees of failure will not consume ammo. This is my own addition.
 
-**Warning**: Lightning Attacks have their maximum hits limited to WS Bonus divided by two (minimum two). Swift Attacks have their maximum hits limited to WS Bonus divided by three (minimum three). I found the normal limits too generous.
-
-**Warning**: Proven(X) weapons do not increase damage rolls below X to X. Instead, dice that are below X are re-rolled once. There is no easy way to increase dice to X, however it is easy to re-roll dice that are below X in Roll20.
-
 The API Command will output the following
 * An announcement if the weapon jammed or overheated.
 * A link to the weapon used.
@@ -58,6 +54,38 @@ The API Command will output the following
 This API Command makes use of the [eachCharacter()](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js) function.
 
 This API Command makes use of the [attrValue()](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js) function.
+
+The following Talents, Traits, and Qualities are currently accounted for in TheAttack
+* Accurate
+* Proven - **Warning**: Proven(X) weapons do not increase damage rolls below X to X. Instead, dice that are below X are re-rolled once. There is no easy way to increase dice to X, however it is easy to re-roll dice that are below X in Roll20.
+* Tearing
+* Flesh Render
+* Crushing Blow
+* Mighty Shot
+* Force - only the PR bonus to Damage and Penetration
+* Storm
+* Blast - hits are multiplied after TheAttack for use with [HordeKill.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/HordeKill.js) and [ApplyDamage](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/ApplyDamage).
+* Spray - hits are multiplied after TheAttack for use with [HordeKill.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/HordeKill.js) and [ApplyDamage](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/ApplyDamage). Also Auto Hits.
+* Devastating - only the additional Horde Damage.
+* Twin Linked - **Warning**: Doubles the max hits instead of allowing for an additional hit.
+* Lance
+* Razor Sharp
+* Maximal - **Warning**: Instead of the flat bonuses, it grants the following benefits
+  * +33% Range
+  * +50% Damage Dice
+  * +25% Damage Base
+  * +20% Penetration
+  * +50% Blast
+* Swift Attack - **Warning**: Swift Attacks have their maximum hits limited to WS Bonus divided by three (minimum three). I found the normal limits too generous.
+* Lightning Attack - **Warning**: Lightning Attacks have their maximum hits limited to WS Bonus divided by two (minimum two). I found the normal limits too generous.
+* Reliable - **Warning**: Reliable weapons will not receive a Jamming alert unless they roll a natural 100.
+* Unreliable
+* Overheats
+* Horde Damage - Additional Horde Damage per Hit. Based on Hellfire Rounds
+* Damage - Allows Special Ammunition to add to the weapon's damage.
+* Pen - Allows Special Ammunition to add to or overwrite the weapon's penetration.
+* Type - Allows Special Ammunition to overwrite the weapon's damage type.
+
 
 ## Requirements
 
