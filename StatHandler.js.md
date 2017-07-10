@@ -23,7 +23,7 @@ You can correct for spelling, capitalization, spacing, and alternate names withi
 
 The basic setup provided does not make use of the partyStat option. See below for the effects of the partyStat option.
 
-My personal setup is contained within StatRoll.js. This is to keep it outside of the General Utility folder.
+My personal setup is contained within [StatRoll.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/StatRoll.js). This is to keep it outside of the General Utility folder.
 
 
 ## Usage
@@ -59,6 +59,7 @@ Examples
 * options allows for the following
   * options["show"] - a flag for whether or not any results or alerts will be shown. By default this will be true.
   * options["partyStat"] - a flag for whether or not the attribute is a globally unique attribute shared by the whole party (ie The attribute is not held by the selected character). By default this will be false.
+  * option["bar"] - the name of the token bar we are using. Limited to bar1, bar2, and bar3.
 
 statHandler() uses [eachCharacter()](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js), applying the API Command to each selected character.
 
