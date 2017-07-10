@@ -16,14 +16,6 @@ Sets the following details on the selected graphic:
 * bar3_link: ""
 * represents: character id
 * name: character name
-* bar1_value: Fatigue
-* bar2_value: Fate
-* bar3_value: Wounds
-* bar1_max: Fatigue
-* bar2_max: Fate
-* bar3_max: Wounds
-* bar1_value: Fatigue
-* bar2_value: Fate
 * showname: true
 * showplayers_name: true
 * showplayers_bar1: true
@@ -31,6 +23,21 @@ Sets the following details on the selected graphic:
 * showplayers_bar3: true
 * showplayers_aura1: true
 * showplayers_aura2: true
+
+If the character sheet is a character
+* bar1_value, bar1_max: Fatigue
+* bar2_value, bar2_max: Fate
+* bar3_value, bar3_max: Wounds
+
+If the character sheet is a vehicle
+* bar1_value, bar1_max: Tactical Speed
+* bar2_value, bar2_max: Aerial Speed
+* bar3_value, bar3_max: Structural Integrity
+
+If the character sheet is a starship
+* bar1_value, bar1_max: Population
+* bar2_value, bar2_max: Moral
+* bar3_value, bar3_max: Hull
 
 Once the graphic is detailed, it is saved as the character's default token.
 
