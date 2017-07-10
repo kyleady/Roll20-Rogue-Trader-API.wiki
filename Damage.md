@@ -17,4 +17,5 @@ The following is a list of scripts and folders of scripts that use the Damage Va
 * [DamageCatcher.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/DamageCatcher.js) - Watches for attacks, recording all of the Damage Variables.
 * [DamageHandler.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/DamageHandler.js) - API Commands for directly viewing and editing the damage variables.
 * [ManualHitsConversion.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/ManualHitsConversion.js) - API Commands for old programming where Hits had to be converted.
+* [HordeKill.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/HordeKill.js) - API Command for representing Horde damage by killing a large number of individual tokens.
 * [StarshipDamageCatcher.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/StarshipDamageCatcher.js) - Watches for starship attacks, recording all of the Damage Variables.
