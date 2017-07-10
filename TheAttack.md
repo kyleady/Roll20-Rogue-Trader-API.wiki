@@ -19,6 +19,7 @@ This API Command wraps up all the details of rolling to hit, rolling damage, and
     * Semi Auto
     * Full Auto
     * Called Shot
+    * All Out Attack
     * Swift Attack
     * Lightning Attack
   * whisper - should this attack be privately whispered to the GM? By default NPC attacks are whispered to the GM and player attacks are made publicly.
@@ -45,6 +46,7 @@ If you need to keep track of the ammo of two identical weapons separately, give 
 **Warning**: Proven(X) weapons do not increase damage rolls below X to X. Instead, dice that are below X are re-rolled once. There is no easy way to increase dice to X, however it is easy to re-roll dice that are below X in Roll20.
 
 The API Command will output the following
+* An announcement if the weapon jammed or overheated.
 * A link to the weapon used.
 * A link to the ammunition used (if used).
 * The Rate of Fire and max number of hits.
