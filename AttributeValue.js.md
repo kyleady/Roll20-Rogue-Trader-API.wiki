@@ -12,7 +12,8 @@ A single function that can read and write character attributes. It can specify t
   * graphicid - the id of the token which represents the character that holds the attribute you are trying to access.
   * characterid - the id of the character that holds the attribute you are trying to access.
   * setTo - the value you are writing to the attribute.
-  * delete - deletes the temporary attribute from the graphic. 
+  * delete - deletes the temporary attribute from the graphic.
+  * bar - the token bar to use instead of the named attribute. options["bar"] must be "bar1", "bar2", or "bar3".
 
 A generic character is identified by a token which does not link any of its three bars yet still represents a character. If this is the case, when attempting to read that token's attributes, attrValue() will first attempt to find the attribute within a [Text Hash](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/TextHash.js) within the GM Notes of the token. When writing to this token's attributes, it will write to the [Text Hash](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/TextHash.js), leaving the character sheet untouched. This only applies to current values. Any attempt to read or write to the max value of a generic character will be directed to the character sheet.
 
