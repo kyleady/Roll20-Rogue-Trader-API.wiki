@@ -75,9 +75,17 @@ Outputs the text for [TheAttack](https://github.com/kyleady/Roll20-Rogue-Trader-
 The following details are handled:
 
   * Modifier: If the weapon does not auto hit, a [Roll Query](https://wiki.roll20.net/Macros#Using_a_variable_with_a_Macro) will be given for a toHit modifier.
-  * Rate of Fire: If the weapon has more than one Rate of Fire, a drop down [Roll Query](https://wiki.roll20.net/Macros#Using_a_variable_with_a_Macro) will be given to select one of the Rates of Fire that the weapon has.
+  * Rate of Fire: If the weapon has more than one Rate of Fire, a drop down [Roll Query](https://wiki.roll20.net/Macros#Using_a_variable_with_a_Macro) will be given to select one of the Rates of Fire that the weapon has and that the character can make. The following Rates of Fire can be included:
+    * Single
+    * Called Shot
+    * Semi Auto
+    * Full Auto
+    * All Out Attack
+    * Swift Attack
+    * Lightning Attack
   * Effective Psy Rating: If the weapon is a Psychic Ability, a [Roll Query](https://wiki.roll20.net/Macros#Using_a_variable_with_a_Macro) will allow the player to specify their Effective Psy Rating.
   * Special Ammunition: If the ammo array exists and has more than one option, a drop down [Roll Query](https://wiki.roll20.net/Macros#Using_a_variable_with_a_Macro) will allow the player to specify the Special Ammunition they are using.
+  * Maximal: If the weapon has the Maximal Special Rule, a [Roll Query](https://wiki.roll20.net/Macros#Using_a_variable_with_a_Macro) will ask the user if they want to "Use Maximal".
 
 #### INQWeapon.prototype.toNote()
 
