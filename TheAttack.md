@@ -39,6 +39,8 @@ The ammo will be tracked with an attribute on the character named "Ammo - \<weap
 
 If you need to keep track of the ammo of two identical weapons separately, give them custom names within the options hash such as Bolt Pistol 1 and Bolt Pistol 2.
 
+If a player is using a vehicle to fire a weapon, TheAttack will use [DefaultCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/DefaultCharacter.js) to use their character's stats to fire the weapon, but it will track the ammo on the selected vehicle.
+
 **Warning**: Called Shots that miss by less than three degrees of failure will not consume ammo. This is my own addition.
 
 The API Command will output the following
