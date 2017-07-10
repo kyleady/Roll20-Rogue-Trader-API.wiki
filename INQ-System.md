@@ -6,4 +6,5 @@ This section contains all of the scripts for my personal campaigns. The system i
 + [WeaponHandling](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/WeaponHandling) - API Commands which allow the GM to hand out or remove weapons/psychic powers/gear while also creating character abilities to players to easily use those weapons/psychic powers. Also provides API Commands for players to reload these weapons.
 + [CritLink.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CritLink.js) - API Command for finding the right critical effect table for the right circumstance.
 + [Initiative.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Initiative.js) - API Commands for rolling, viewing, or editing initiative rolls.
++ [PerilsCatcher.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/PerilsCatcher.js) - Watches for bad events based on Stat Rolls.
 + [ShipCrit.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/ShipCrit.js) - API Command for quickly noting with status markers which starship critical effects the ship token is still suffering from.
