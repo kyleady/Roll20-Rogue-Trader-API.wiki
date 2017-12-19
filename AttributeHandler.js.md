@@ -1,52 +1,28 @@
 ## Purpose
 
-This is an API Command that allows users to view and edit their attributes. However, I cannot know the attributes that you intend to use in your personal campaign. This API Command currently allows players to view/edit all of their characters attributes with no corrections for spelling, capitalization, or spacing.
-
-
-## Setup
-
-Setup is not required, but is encouraged.
-
-You can limit the attributes that players can access by making a list within `yourAttributes`.
-
-    yourAttributes = ["WS", "BS", "S", "T", "Ag", "Per", "Wp", "Int", "Fel"];
-
-You can correct for spelling, capitalization, spacing, and alternate names within `function correctAttributeName(name)`.
-
-    function correctAttributeName(name){
-      if(/^\s*(S|Str|Strength)\s*$/i.test(name)){
-        name = S;
-      }
-      return name;
-    }
-
-
-The basic setup provided does not make use of the partyStat option. See below for the effects of the partyStat option.
-
-My personal setup is contained within [StatRoll.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/StatRoll.js). This is to keep it outside of the General Utility folder.
+This is an API Command that allows users to view and edit their attributes. However, I cannot know the attributes that you intend to use in your personal campaign. This API Command currently allows players to view/edit all of their character's attributes with no corrections for spelling, capitalization, or spacing.
 
 
 ## Usage
 
-#### ![max] attr \<attribute name\> \<operator\> [\<modifier sign\>] [\<modifier absolute value\>]
+#### !attr [max] \<attribute name\> \<operator\> [\<modifier\>]
   * max will signal that we are working with the maximum of the attribute instead of its current value.
   * attribute name is the name of the attribute we are working with
   * operator is the type of operation we are doing on the attribute. See [NumberModifier.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/NumberModifier.js).
   * modifier sign is the sign of the modifier, + or -.
-  * modifier absolute value is the positive integer value of the modifier. It may also be the words current or max.
+  * modifier is the value of the modifier. It may also be the words current or max.
 
 Allows players to view and edit their attributes by making use of statHandler().
 
-
 Examples
 
-**!attr WS ?+ 10** would privately report the selected characters' Weapon Skill attribute +10 to the user.
+**!attr WS ?+ 10** would privately report the selected characters' WS attribute +10 to the user, without modifying the attributes.
 
-**!attr Int /= 2** would divide the selected characters' Intelligence attribute by two.
+**!attr Int /= 2** would divide the selected characters' Int attributes by two.
 
-**!max attr S = current** would set the selected characters' max Strength equal to their current values.
+**!max attr S = current** would set the selected characters' max S equal to the current values.
 
-#### statHandler(matches, msg, options)
+#### attributeHandler(matches, msg, options)
 
 * matches is an array of the matches delivered by CentralInput.
   * matches[0] is the same as msg.content, but is not used within this function.
@@ -73,22 +49,32 @@ If you attempt to set a temporary attribute in the graphic's gmnotes equal to it
 
 Note that players will not be alerted if the gm makes a change.
 
-#### attrTable(name, current, max, options)
+#### correctAttributeName(name)
 
-* *name* is the title of the table.
-* *current* is the current value of the attribute being displayed in the table.
-* *max* is the max value of the attribute being displayed in the table.
-* *options* is an object storing all the additional options for the function
-  * *options["color"]* is the color used for the Max and Current labels.
+This function is meant be be edited by you to correct common synonyms for your Attributes into the exact Attribute name with perfect capitalization and spacing.
 
-Outputs an HTML table as a string.
+Currently it only trims off any extra spaces from the names.
+
+It is used by attributeHandler().
+
+#### makeAttributeHandlerRegex(attributes)
+
+Returns a regex for attributeHandler() when adding it to the CentralInput object.
+
+If attributes is not defined, it will create a regex that will allow any attribute name.
+
+If attributes is an Array of strings, it will create a regex that will only allow the attribute names given. It will also not start with attr.
+
+If attributes is a string, it will make it into an Array of that one string before continuing as usual.
 
 ## Requirements
+* AttributeTable.js
 * [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js)
 * [CanViewAttribute.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CanViewAttribute.js)
 * [CentralInput.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CentralInput.js)
 * [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js) 
 * [GetLink.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/GetLink.js)
+* ModifyAttribute.js
 * [NumberModifier.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/NumberModifier.js)
 * [TextHash.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/TextHash.js)
 * [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
