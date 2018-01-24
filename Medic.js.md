@@ -2,25 +2,25 @@
 
 Keeping track of healing in Black Crusade is not that difficult, but the entire point of all these API Commands it to avoid wasting time opening Character sheets, calculating values, and writing them down. This API Command allows players to heal up to the highest value they can heal to while recording their new highest healing value.
 
+See [MedicCatcher.js] on how the Max Healing attribute is updated even when not using the Medic API Command.
+
 ## Usage
 
 **!Medic \<x\>** (Players and GM)
 
-Attempts to increase the bar3 (red bar) of the selected tokens by x. This bar is either linked to the Wounds Attribute or represents the Wounds Attribute unique to that token.
+Attempts to increase the bar3 (red bar) of the selected tokens by *x*. This bar is either linked to the Wounds Attribute or represents the Wounds Attribute unique to that token.
 
-If the Max Healing attribute exists and bar3 would be increased beyond Max Healing's current value, bar3 is reduced to the Max Healing value.
+If the Max Healing value exists and the attempted healing would increase bar3 beyond Max Healing, the attempted healing is reduced until it only brings bar3 up to the Max Healing value.
 
-If bar3 would be increased beyond its max value, bar3 is reduced to its max value.
+#### Example 1
+Drave has 2 out of 10 Wounds left. His Max Healing value is 3. The command **!medic 2** is entered while selecting him. Adding 2 points of healing to his two remaining Wounds would bring him over his Max Healing value of 3. Thus, he is only healed to 3 out of 10 Wounds.
 
-Max Healing is now set to the token's bar3 through [attrValue()](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js). If it did not exist before, it exists now.
+If the attempted healing would increase bar3 beyond its max value, the attempted healing will be reduced until it only brings bar3 to its maximum.
 
-**on("change:attribute:current")**
+#### Example 2
+Drave has 2 out of 10 Wounds left, but no Max Healing value exists for him yet. The command **!medic 1000** is entered while selecting him. Adding 1000 points of healing to his two remaining Wounds would bring him over his maximum 10 Wounds. Thus, he is only healed to 10 out of 10 Wounds.
 
-If any graphic that represents a character has their bar3 increased above their Max Healing, this is interpreted as the character receiving proper care. Their Max Healing attribute (if it exists) is increased to the character's new bar3 value. However, if the Max Healing would go above the character's max bar3 value, it is reduced to that max value. The GM is alerted to the change in Max Healing.
-
-If you have multiple tokens linked to the same character (perhaps on different pages) this event will trigger for each token. This is fine because this function is idempotent. It sets the Max Healing value to the new value the first time and then notices there is nothing to change each time after that.
-
-This function will not trigger if you change a character's Wounds attribute from the character sheet while there is no token in the entire campaign that has its bar3 linked to the character's Wounds. This is highly unlikely to occur but it is worth knowing.
+Max Healing is now set to the token's bar3 through [attributeValue()](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js). If the Max Healing value did not exist before, it exists now.
 
 ## Requirements
 
