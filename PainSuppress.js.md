@@ -4,7 +4,7 @@ Shorthand for [AddCounter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API
 
 ## Usage
 
-#### !Pain Suppress \<input text\> 
+#### !Pain Suppress \<input text\> (Players and GM)
 
 Uses [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js) to find "Ammo - Pain Suppressants" to determine the number of remaining Pain Suppressants the selected token has. Note that this clip will work with [ReloadWeapon.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/ReloadWeapon.js).
 
