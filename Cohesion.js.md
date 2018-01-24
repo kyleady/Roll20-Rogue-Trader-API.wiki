@@ -14,5 +14,5 @@ Utilizes the [statHandler()](https://github.com/kyleady/Roll20-Rogue-Trader-API/
 ## Requirements
 * Must have a Cohesion Attribute somewhere in the Campaign.
 * [CentralInput.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/CentralInput.js)
-* [StatHandler.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/StatHandler.js)
+* AttributeHandler.js
 * [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
