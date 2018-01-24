@@ -10,6 +10,8 @@ If they successfully spent a Fate Point, a whisper will be sent to the user deta
 
 ## Requirements
 
+* Announce.js
 * [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js)
+* CentralInput.js
 * [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js)
 * [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
