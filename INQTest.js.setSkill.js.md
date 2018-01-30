@@ -10,7 +10,7 @@ Though it will first check [INQTest.js.getCharacteristic.js](https://github.com/
 
 #### INQTest.prototype.getSkill(user_input)
 
-*user_input* is a string. That string is compared to each option in the INQTest.js.skills.js array. This is done so by converting each of the options into a RegExp through toRegex.js.
+*user_input* is a string. That string is compared to each option in the INQTest.js.skills.js array. This is done so by converting each of the options into a RegExp through toRegex.js. Anything in parenthesis is ignored so that Skill Groups can be included.
 
 If a match is found, the proper name for the Skill will be saved to `this.Skill`, the Default Characteristic will be saved to `this.Characteristic` and the method will return `true`.
 
@@ -26,6 +26,16 @@ myTest.setCharacteristic('Fellowship');
 
 //myTest.Characteristic == 'Fe';
 //myTest.Skill == 'Intimidate';
+````
+
+setSkill() will ignore Skill Groups.
+````
+var myTest = new INQTest();
+myTest.setSkill('Pilot(Personal)');
+
+//myTest.Characteristic == 'Ag';
+//myTest.Skill == 'Pilot';
+//myTest.Subgroup == undefined;
 ````
 
 setSkill() will accept Characteristics.
