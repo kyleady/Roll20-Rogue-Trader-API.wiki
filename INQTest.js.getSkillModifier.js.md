@@ -53,7 +53,7 @@ myTest.getSkillModifier(inqcharacter);
 // adds {Name: 'Skill', Value: 10} to myTest.Modifiers
 ````
 
-If no modifiers are found, it will add a penalty instead
+If no modifiers are found, it will add a penalty instead.
 ````
 var inqcharacter = new INQCharacter();
 inqcharacter.List.Skills.push(new INQLink('Medicae'));
