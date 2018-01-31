@@ -15,4 +15,4 @@ Allows the GM to use the INQTime.js system to keep a record of events that have 
 
 If the event took place in the past, it will be recorded in the Roll20 Handout named Logbook. If the event took place in the future, it will be recorded in the Roll20 Handout named Calendar.
 
-For more details see INQCalendar.
+For the format of dates and time periods, see INQCalendar.js.toObj.js.
