@@ -4,20 +4,19 @@ Allows the gm to quickly reset every stat and remove all status markers of every
 
 ## Usage
 
-**!Reset [Token]**
+**!Reset** (GM only)
 
-**!Everything = Max** (GM only)
+Will also accept the following alternate commands
+* **!Reset Tokens** - The 's' is optional.
+* **!Reset All**
+* **!Everything = Max**
+* **!All = Max**
 
-   Checks if a selected token is linked to a character. If so, it will do the following
+Checks if a selected token is linked to a character. If so, it will do the following
 
 * Set each attribute the linked character has to its max value.
 * Set each bar the token has to its max value.
 * Remove any status markers on the graphic.
-* Deletes any gmnotes on the graphic (specifically to target any local attributes left by [AttributeValue.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/AttributeValue.js))
+* Deletes any gmnotes on the graphic (specifically to target [LocalAttributes.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/LocalAttributes.js))
 
 Even though certain attributes may be linked to the character sheet, and resetting them on the character sheet will reset them on the token, the double work accounts for when the bars are not linked to any attributes.
-
-## Requirements
-
-* [EachCharacter.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/EachCharacter.js)
-* [Whisper.js](https://github.com/kyleady/Roll20-Rogue-Trader-API/wiki/Whisper.js)
